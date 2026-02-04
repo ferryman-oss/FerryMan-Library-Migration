@@ -1,0 +1,597 @@
+[
+  {
+    "group_id": "asm",
+    "artifact_id": "asm-commons",
+    "version": "3.3.1"
+  },
+  {
+    "group_id": "asm",
+    "artifact_id": "asm",
+    "version": "3.3.1"
+  },
+  {
+    "group_id": "at.favre.lib",
+    "artifact_id": "bcrypt",
+    "version": "0.9.0"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-classic",
+    "version": "1.2.11"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-classic",
+    "version": "1.2.3"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-classic",
+    "version": "1.5.3"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-classic",
+    "version": "1.5.6"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-core",
+    "version": "1.1.8"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-core",
+    "version": "1.2.3"
+  },
+  {
+    "group_id": "ch.qos.logback",
+    "artifact_id": "logback-core",
+    "version": "1.5.3"
+  },
+  {
+    "group_id": "com.azure.spring",
+    "artifact_id": "spring-cloud-azure-starter",
+    "version": "5.22.0"
+  },
+  {
+    "group_id": "com.azure.spring",
+    "artifact_id": "spring-messaging-azure-servicebus",
+    "version": "5.22.0"
+  },
+  {
+    "group_id": "com.beust",
+    "artifact_id": "jcommander",
+    "version": "1.18"
+  },
+  {
+    "group_id": "com.bucket4j",
+    "artifact_id": "bucket4j-core",
+    "version": "8.10.1"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-databind",
+    "version": "2.11.4"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-databind",
+    "version": "2.17.2"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-databind",
+    "version": "2.18.2"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.core",
+    "artifact_id": "jackson-databind",
+    "version": "2.6.1"
+  },
+  {
+    "group_id": "com.fasterxml.jackson.datatype",
+    "artifact_id": "jackson-datatype-jsr310",
+    "version": "2.11.4"
+  },
+  {
+    "group_id": "com.fasterxml.uuid",
+    "artifact_id": "java-uuid-generator",
+    "version": "5.0.0"
+  },
+  {
+    "group_id": "com.github.ben-manes.caffeine",
+    "artifact_id": "caffeine",
+    "version": "2.9.3"
+  },
+  {
+    "group_id": "com.github.ben-manes.caffeine",
+    "artifact_id": "caffeine",
+    "version": "3.1.5"
+  },
+  {
+    "group_id": "com.google.code.gson",
+    "artifact_id": "gson",
+    "version": "2.11.0"
+  },
+  {
+    "group_id": "com.google.code.gson",
+    "artifact_id": "gson",
+    "version": "2.2.1"
+  },
+  {
+    "group_id": "com.google.code.gson",
+    "artifact_id": "gson",
+    "version": "2.8.0"
+  },
+  {
+    "group_id": "com.google.http-client",
+    "artifact_id": "google-http-client-gson",
+    "version": "1.42.3"
+  },
+  {
+    "group_id": "com.googlecode.json-simple",
+    "artifact_id": "json-simple",
+    "version": "1.1.1"
+  },
+  {
+    "group_id": "com.microsoft.playwright",
+    "artifact_id": "playwright",
+    "version": "1.52.0"
+  },
+  {
+    "group_id": "com.squareup.okhttp3",
+    "artifact_id": "okhttp",
+    "version": "3.9.0"
+  },
+  {
+    "group_id": "com.squareup.retrofit2",
+    "artifact_id": "converter-jackson",
+    "version": "2.9.0"
+  },
+  {
+    "group_id": "com.yetanalytics",
+    "artifact_id": "xapi-tools",
+    "version": "0.0.2"
+  },
+  {
+    "group_id": "com.zaxxer",
+    "artifact_id": "HikariCP",
+    "version": "1.3.3"
+  },
+  {
+    "group_id": "com.zaxxer",
+    "artifact_id": "HikariCP",
+    "version": "2.4.6"
+  },
+  {
+    "group_id": "com.zaxxer",
+    "artifact_id": "HikariCP",
+    "version": "3.2.0"
+  },
+  {
+    "group_id": "dev.arbjerg",
+    "artifact_id": "lavalink-client",
+    "version": "3.0.0"
+  },
+  {
+    "group_id": "info.picocli",
+    "artifact_id": "picocli",
+    "version": "3.7.0"
+  },
+  {
+    "group_id": "io.airlift",
+    "artifact_id": "aircompressor",
+    "version": "0.27"
+  },
+  {
+    "group_id": "io.github.graphql-java",
+    "artifact_id": "graphql-java-annotations",
+    "version": "21.5"
+  },
+  {
+    "group_id": "io.github.lukehutch",
+    "artifact_id": "fast-classpath-scanner",
+    "version": "1.9.18"
+  },
+  {
+    "group_id": "io.github.resilience4j",
+    "artifact_id": "resilience4j-all",
+    "version": "2.3.0"
+  },
+  {
+    "group_id": "io.github.robothy",
+    "artifact_id": "local-s3-rest",
+    "version": "1.20"
+  },
+  {
+    "group_id": "io.javalin",
+    "artifact_id": "javalin",
+    "version": "6.6.0"
+  },
+  {
+    "group_id": "io.jenkins.plugins",
+    "artifact_id": "apache-httpcomponents-client-5-api",
+    "version": "5.4-136.v5a_21779c63f8"
+  },
+  {
+    "group_id": "io.jenkins.plugins",
+    "artifact_id": "jakarta-activation-api",
+    "version": "2.0.1-2"
+  },
+  {
+    "group_id": "io.jenkins.plugins",
+    "artifact_id": "jakarta-mail-api",
+    "version": "2.0.1-2"
+  },
+  {
+    "group_id": "io.nayuki",
+    "artifact_id": "qrcodegen",
+    "version": "1.8.0"
+  },
+  {
+    "group_id": "io.quarkiverse.barcode",
+    "artifact_id": "quarkus-zxing",
+    "version": "0.0.2"
+  },
+  {
+    "group_id": "io.roastedroot",
+    "artifact_id": "zerofs",
+    "version": "0.0.1"
+  },
+  {
+    "group_id": "jakarta.servlet",
+    "artifact_id": "jakarta.servlet-api",
+    "version": "6.0.0"
+  },
+  {
+    "group_id": "jakarta.validation",
+    "artifact_id": "jakarta.validation-api",
+    "version": "3.1.0"
+  },
+  {
+    "group_id": "jakarta.ws.rs",
+    "artifact_id": "jakarta.ws.rs-api",
+    "version": "3.1.0"
+  },
+  {
+    "group_id": "net.htmlparser.jericho",
+    "artifact_id": "jericho-html",
+    "version": "3.4"
+  },
+  {
+    "group_id": "net.logstash.logback",
+    "artifact_id": "logstash-logback-encoder",
+    "version": "7.4"
+  },
+  {
+    "group_id": "org.apache.commons",
+    "artifact_id": "commons-compress",
+    "version": "1.24.0"
+  },
+  {
+    "group_id": "org.apache.commons",
+    "artifact_id": "commons-configuration2",
+    "version": "2.9.0"
+  },
+  {
+    "group_id": "org.apache.httpcomponents.client5",
+    "artifact_id": "httpclient5",
+    "version": "5.3.1"
+  },
+  {
+    "group_id": "org.apache.httpcomponents.core5",
+    "artifact_id": "httpcore5",
+    "version": "5.3.2"
+  },
+  {
+    "group_id": "org.apache.httpcomponents",
+    "artifact_id": "httpclient",
+    "version": "4.3.5"
+  },
+  {
+    "group_id": "org.apache.httpcomponents",
+    "artifact_id": "httpclient",
+    "version": "4.5.8"
+  },
+  {
+    "group_id": "org.apache.httpcomponents",
+    "artifact_id": "httpcore",
+    "version": "4.3.2"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-api",
+    "version": "2.11.0"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-api",
+    "version": "2.11.1"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-api",
+    "version": "2.17.2"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-api",
+    "version": "2.24.3"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core-test",
+    "version": "2.20.0"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core",
+    "version": "2.11.1"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core",
+    "version": "2.17.0"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core",
+    "version": "2.20.0"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-core",
+    "version": "2.24.1"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-slf4j-impl",
+    "version": "2.17.2"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-slf4j-impl",
+    "version": "2.20.0"
+  },
+  {
+    "group_id": "org.apache.logging.log4j",
+    "artifact_id": "log4j-slf4j2-impl",
+    "version": "2.24.1"
+  },
+  {
+    "group_id": "org.assertj",
+    "artifact_id": "assertj-core",
+    "version": "3.11.1"
+  },
+  {
+    "group_id": "org.assertj",
+    "artifact_id": "assertj-core",
+    "version": "3.27.3"
+  },
+  {
+    "group_id": "org.assertj",
+    "artifact_id": "assertj-core",
+    "version": "3.5.2"
+  },
+  {
+    "group_id": "org.bidib.jbidib",
+    "artifact_id": "jbidibc-jserialcomm",
+    "version": "2.0.18"
+  },
+  {
+    "group_id": "org.dflib.jjava",
+    "artifact_id": "jupyter-jvm-basekernel",
+    "version": "1.0-M3"
+  },
+  {
+    "group_id": "org.jboss.narayana.jta",
+    "artifact_id": "narayana-jta-jakarta",
+    "version": "5.13.1.Final"
+  },
+  {
+    "group_id": "org.json",
+    "artifact_id": "json",
+    "version": "20131018"
+  },
+  {
+    "group_id": "org.junit-pioneer",
+    "artifact_id": "junit-pioneer",
+    "version": "2.2.0"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter-api",
+    "version": "5.10.3"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter-api",
+    "version": "5.9.3"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter-engine",
+    "version": "5.0.2"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter-engine",
+    "version": "5.10.3"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter",
+    "version": "5.10.0"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter",
+    "version": "5.10.2"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter",
+    "version": "5.10.3"
+  },
+  {
+    "group_id": "org.junit.jupiter",
+    "artifact_id": "junit-jupiter",
+    "version": "5.11.0"
+  },
+  {
+    "group_id": "org.junit.platform",
+    "artifact_id": "junit-platform-runner",
+    "version": "1.0.2"
+  },
+  {
+    "group_id": "org.jupnp",
+    "artifact_id": "org.jupnp.support",
+    "version": "2.7.1"
+  },
+  {
+    "group_id": "org.jupnp",
+    "artifact_id": "org.jupnp",
+    "version": "2.7.1"
+  },
+  {
+    "group_id": "org.kohsuke",
+    "artifact_id": "github-api",
+    "version": "1.326"
+  },
+  {
+    "group_id": "org.mapstruct",
+    "artifact_id": "mapstruct",
+    "version": "1.5.3.Final"
+  },
+  {
+    "group_id": "org.mock-server",
+    "artifact_id": "mockserver-junit-jupiter-no-dependencies",
+    "version": "5.15.0"
+  },
+  {
+    "group_id": "org.mockito",
+    "artifact_id": "mockito-core",
+    "version": "1.9.0"
+  },
+  {
+    "group_id": "org.mockito",
+    "artifact_id": "mockito-junit-jupiter",
+    "version": "5.11.0"
+  },
+  {
+    "group_id": "org.mockito",
+    "artifact_id": "mockito-junit-jupiter",
+    "version": "5.15.2"
+  },
+  {
+    "group_id": "org.mockito",
+    "artifact_id": "mockito-junit-jupiter",
+    "version": "5.16.0"
+  },
+  {
+    "group_id": "org.ops4j.pax.logging",
+    "artifact_id": "pax-logging-api",
+    "version": "1.6.0"
+  },
+  {
+    "group_id": "org.ops4j.pax.logging",
+    "artifact_id": "pax-logging-service",
+    "version": "1.6.0"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "jcl-over-slf4j",
+    "version": "1.7.22"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "log4j-over-slf4j",
+    "version": "1.7.22"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version": "1.6.1"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version": "1.7.22"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version": "1.7.25"
+  },
+  {
+    "group_id": "org.slf4j",
+    "artifact_id": "slf4j-api",
+    "version": "2.0.16"
+  },
+  {
+    "group_id": "org.snakeyaml",
+    "artifact_id": "snakeyaml-engine",
+    "version": "2.9"
+  },
+  {
+    "group_id": "org.springframework.boot",
+    "artifact_id": "spring-boot-starter-data-mongodb",
+    "version": "3.4.2"
+  },
+  {
+    "group_id": "org.springframework.kafka",
+    "artifact_id": "spring-kafka-test",
+    "version": "3.3.3"
+  },
+  {
+    "group_id": "org.springframework.kafka",
+    "artifact_id": "spring-kafka",
+    "version": "3.3.3"
+  },
+  {
+    "group_id": "org.testng",
+    "artifact_id": "testng",
+    "version": "5.8"
+  },
+  {
+    "group_id": "org.testng",
+    "artifact_id": "testng",
+    "version": "7.9.0"
+  },
+  {
+    "group_id": "org.wiremock.integrations",
+    "artifact_id": "wiremock-spring-boot",
+    "version": "3.0.2"
+  },
+  {
+    "group_id": "org.wiremock",
+    "artifact_id": "wiremock-jetty12",
+    "version": "3.12.1"
+  },
+  {
+    "group_id": "org.xhtmlrenderer",
+    "artifact_id": "flying-saucer-pdf",
+    "version": "9.5.2"
+  },
+  {
+    "group_id": "software.amazon.awssdk",
+    "artifact_id": "elasticache",
+    "version": "2.25.56"
+  },
+  {
+    "group_id": "software.amazon.awssdk",
+    "artifact_id": "lambda",
+    "version": "2.29.50"
+  },
+  {
+    "group_id": "software.amazon.awssdk",
+    "artifact_id": "s3",
+    "version": "2.28.27"
+  },
+  {
+    "group_id": "uk.org.webcompere",
+    "artifact_id": "system-stubs-junit4",
+    "version": "2.1.3"
+  }
+]

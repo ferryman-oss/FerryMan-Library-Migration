@@ -1,0 +1,77 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Fix Result</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/diff2html@2.11.2/dist/diff2html.min.css">
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.0/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/diff2html@2.11.2/dist/diff2html.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/diff2html@2.11.2/dist/diff2html-ui.min.js"></script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        .code-diff-part {
+            width: 100%;
+        }
+
+        .d-none {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="container-fluid">
+<div class="code-diff-part">
+    #set($index=1)
+    #foreach($!{modifiedCodeFile} in $!{context.modifiedCodeFileList})
+        <div class="code-diff-container my-4">
+            <h5>$!{modifiedCodeFile.codeFilePath}</h5>
+            <div class="code-diff-box" id="code_diff_${index}"></div>
+            <pre class="d-none" id="diff_raw_${index}">$esc.html($!{modifiedCodeFile.codeDiffStr})</pre>
+
+            <hr/>
+        </div>
+        #set($index=$index+1)
+    #end
+</div>
+
+</body>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.code-diff-box').forEach(function (box) {
+            const idx = box.id.replace('code_diff_', '');
+            const raw = document.getElementById('diff_raw_' + idx);
+            const diffStr = raw ? raw.textContent.trim() : '';
+            renderDiff('#' + box.id, diffStr);
+        });
+    });
+
+    function renderDiff(div_id, diffStr) {
+        if (diffStr) {
+            var diff2htmlUi = new Diff2HtmlUI({diff: diffStr});
+            diff2htmlUi.draw(div_id, {
+                inputFormat: 'diff',
+                outputFormat: 'side-by-side',
+                showFiles: false,
+                matching: 'lines',
+                synchronisedScroll: true
+            });
+        } else {
+            $(div_id).text("There is 'No Diff' in this code file!");
+        }
+    }
+</script>
+</html>

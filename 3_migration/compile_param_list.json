@@ -1,0 +1,19 @@
+[
+    "-Ddependency-check.skip=true",
+    "-Dfindbugs.skip=true",
+    "-Dgpg.skip=True",
+    "-Dgpg.skip=true",
+    "-Dlicense.skip=true",
+    "-Dmaven.javadoc.skip=true",
+    "-Dpmd.skip=true",
+    "-Drat.skip=true",
+    "-DskipTests", 
+    "-Dspotless.check.skip=true",
+    "-Dspotless.skip=true",
+    "-Dspring-boot.build-image.skip=true", 
+    "-Dcheckstyle.skip=true", 
+    "-Dspring-javaformat.skip=true", 
+    "-Dstyle.color=never", 
+    "-Djansi.force=false", 
+    "-Dformatter.skip=true"
+]
